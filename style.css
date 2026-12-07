@@ -21,13 +21,13 @@ body {
   cursor: pointer;
   transition: background-color 0.3s;
 }
-/* Hover: menu button changes colour when the mouse is on it */
+
 .menu button:hover {
   background-color: white;
   color: black;
 }
 
-/* ===== Pages: hidden by default, JavaScript shows one ===== */
+
 .page {
   display: none;
   max-width: 700px;
@@ -59,7 +59,7 @@ input, select, textarea {
   cursor: pointer;
   transition: background-color 0.3s;
 }
-/* Hover: form buttons change colour when the mouse is on them */
+ 
 .box button:hover {
   background-color: darkorange;
   color: white;
